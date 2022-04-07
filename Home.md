@@ -1,3 +1,5 @@
 Welcome to the GraduationProject wiki!
 
-Invite coworker
+# 2022.04.07 
+
+### Flutter 설치 및 
