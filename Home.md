@@ -16,5 +16,7 @@ Welcome to the GraduationProject wiki!
 
 ### Git 사용법 학습
 
+* Git 서버 통합 및 push / pull Test
+
 
 
